@@ -25,12 +25,16 @@ Welcome to **Redzone Studios**! Based in **Azerbaijan**
 
 ### 🚀 Latest Repositories (Auto-Updated)
 
+* **[RedzoneStudiosAz/Suzy-Says](https://github.com/RedzoneStudiosAz/Suzy-Says)** — Modded by Redzone Studios. *(⭐ 0)*
+
 * **[RedzoneStudiosAz/Redzone-Terminal](https://github.com/RedzoneStudiosAz/Redzone-Terminal)** — Turn your Windows Terminal into a sleek crimson-black command center. One-click setup for PowerShell 7, custom Acrylic theme, and an ultra-fast 10-language live system telemetry dashboard. *(⭐ 1)*
 
 
 <br/>
 
 ### ⚡ Recent Activity
+
+* Contributed to **[RedzoneStudiosAz/Suzy-Says](https://github.com/RedzoneStudiosAz/Suzy-Says)** (today)
 
 * Contributed to **[RedzoneStudiosAz/Redzone-Terminal](https://github.com/RedzoneStudiosAz/Redzone-Terminal)** (2 weeks ago)
 
