@@ -36,7 +36,7 @@ Welcome to **Redzone Studios**! Based in **Azerbaijan**
 
 * Contributed to **[RedzoneStudiosAz/Suzy-Says](https://github.com/RedzoneStudiosAz/Suzy-Says)** (1 week ago)
 
-* Contributed to **[RedzoneStudiosAz/Redzone-Terminal](https://github.com/RedzoneStudiosAz/Redzone-Terminal)** (3 weeks ago)
+* Contributed to **[RedzoneStudiosAz/Redzone-Terminal](https://github.com/RedzoneStudiosAz/Redzone-Terminal)** (4 weeks ago)
 
 
 <br/>
