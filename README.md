@@ -25,6 +25,8 @@ Welcome to **Redzone Studios**! Based in **Azerbaijan**
 
 ### 🚀 Latest Repositories (Auto-Updated)
 
+* **[RedzoneStudiosAz/easytap-app](https://github.com/RedzoneStudiosAz/easytap-app)** —  *(⭐ 0)*
+
 * **[RedzoneStudiosAz/Suzy-Says](https://github.com/RedzoneStudiosAz/Suzy-Says)** — Modded by Redzone Studios. *(⭐ 0)*
 
 * **[RedzoneStudiosAz/Redzone-Terminal](https://github.com/RedzoneStudiosAz/Redzone-Terminal)** — Turn your Windows Terminal into a sleek crimson-black command center. One-click setup for PowerShell 7, custom Acrylic theme, and an ultra-fast 10-language live system telemetry dashboard. *(⭐ 1)*
@@ -33,6 +35,8 @@ Welcome to **Redzone Studios**! Based in **Azerbaijan**
 <br/>
 
 ### ⚡ Recent Activity
+
+* Contributed to **[RedzoneStudiosAz/easytap-app](https://github.com/RedzoneStudiosAz/easytap-app)** (today)
 
 * Contributed to **[RedzoneStudiosAz/Suzy-Says](https://github.com/RedzoneStudiosAz/Suzy-Says)** (1 week ago)
 
